@@ -15,4 +15,6 @@ Meanwhile the context is stored in the bot state.
 
 The framework can be used is language independent and supports a lot of different messaging endpoints. 
 
+[A sample can be found here](https://github.com/ESCdeGmbH/echobot)
+
 **You don't have to write much code to create your first chatbot. Try it out!**
