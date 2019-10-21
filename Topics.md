@@ -1,5 +1,5 @@
 The topics of the bot depend on its purpose.
-In our example, the Echobot has only one topic: *echo*. 
+In our example, the [Echobot](https://github.com/ESCdeGmbH/echobot) has only one topic: *echo*. 
 The topic classifier decides which topic is addressed by the user input. 
 
 If you want to include small talk into your bot, there are two ways to do this. The first option is to handle small talk topics as a kind of topics. Thus, you distinguish in your topic classifier between a special topic and a special small talk.
