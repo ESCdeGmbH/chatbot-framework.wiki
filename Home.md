@@ -2,7 +2,7 @@ Welcome to the Chatbot Framework Wiki!
 
 This framework based on [Microsofts Bot Framework](https://dev.botframework.com/) provides an easy applicable and dynamically building dialogue management. 
 
-For classification of user input various classifier can be taken. In our example we've chosen [Microsofts Luis](https://luis.ai/). We recommend to create several apps for classification of: 
+For classification of user input various classifier can be taken. In our [example](https://github.com/ESCdeGmbH/echobot) we've chosen [Microsofts Luis](https://luis.ai/). We recommend to create several apps for classification of: 
 1) Topics (dependent on purpose of the bot)
 2) Question types
 3) Fixed commands (e.g. "cancel")
